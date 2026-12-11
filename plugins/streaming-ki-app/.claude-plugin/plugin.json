@@ -18,5 +18,8 @@
     "brand",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://www.multimediafabrik.com/datenschutz/"
+  "privacyPolicyUrl": "https://www.multimediafabrik.com/datenschutz/",
+  "displayName": "Streaming KI APP",
+  "supportUrl": "https://github.com/MULTIMEDIAFABRIK/streaming-ki-app-mcp/blob/main/SUPPORT.md",
+  "documentationUrl": "https://github.com/MULTIMEDIAFABRIK/streaming-ki-app-mcp/blob/main/docs/en/connect.md"
 }
