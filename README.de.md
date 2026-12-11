@@ -49,16 +49,11 @@ In diesem Repo steht alles, was ein KI-Agent für die Arbeit mit der Streaming K
 
 ## Schnellstart
 
-### 1. Schlüssel holen
+Du brauchst ein Konto ([30 Tage testen](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=schnellstart)). Verbinden ist eine Anmeldung (OAuth), kein Schlüssel zum Kopieren.
 
-Konto anlegen ([30 Tage testen](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=schnellstart)), in der App oben **MCP keys** öffnen, einen Schlüssel mit genau den nötigen Rechten erstellen und kopieren. Er wird nur einmal angezeigt.
+### Claude oder ChatGPT (ohne Installation)
 
-```bash
-export STREAMING_APP_API_KEY="<hier deinen Schlüssel einfügen>"   # macOS, Linux
-```
-```powershell
-$env:STREAMING_APP_API_KEY = "<hier deinen Schlüssel einfügen>"  # Windows PowerShell
-```
+Benutzerdefinierten Konnektor mit der Adresse `https://streaming-app.multimediafabrik.com/api/mcp` anlegen und anmelden.
 
 ### Claude-Code-Plugin (ein Befehl)
 
@@ -67,17 +62,17 @@ claude plugin marketplace add MULTIMEDIAFABRIK/streaming-ki-app-mcp
 claude plugin install streaming-ki-app@multimediafabrik
 ```
 
-Damit sind MCP-Server und die vier Skills eingerichtet. Probier in einer Sitzung: *„Zeig mir meine Bibliotheken und die neuesten PDFs.“*
+Damit sind MCP-Server und die vier Skills eingerichtet. `/mcp` ausführen, bei `streaming-app` *Authenticate* wählen und anmelden. Dann probier: *„Zeig mir meine Bibliotheken und die neuesten PDFs.“*
 
 ### Claude Code ohne Plugin
 
 ```bash
-claude mcp add --transport http streaming-app https://streaming-app.multimediafabrik.com/api/mcp --header 'Authorization: Bearer ${STREAMING_APP_API_KEY}'
+claude mcp add --transport http streaming-app https://streaming-app.multimediafabrik.com/api/mcp
 ```
 
-### Cursor, Codex und andere Clients
+### Cursor, Codex, Skripte und andere Clients
 
-Fertige Einstellungen zum Kopieren: [docs/de/verbinden.md](docs/de/verbinden.md).
+Codex meldet sich ebenfalls per OAuth an. Cursor und Skripte nutzen einen API-Schlüssel aus **MCP keys** in der App. Fertige Einstellungen zum Kopieren: [docs/de/verbinden.md](docs/de/verbinden.md).
 
 ## Enthaltene Skills
 

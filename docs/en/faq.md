@@ -9,10 +9,10 @@ No. The platform is a hosted service. This repository contains the plugin, the s
 No. You use it as a service with your own libraries, brands and keys.
 
 **Which AI clients work?**
-Every client that supports remote MCP servers over Streamable HTTP with a custom header, for example Claude Code, Cursor and Codex.
+Every client that supports remote MCP servers over Streamable HTTP. Claude (web, desktop, Claude Code), ChatGPT and Codex sign in with OAuth; Cursor and other clients use an API key in a header.
 
 **What does the agent see?**
-Only the libraries and permissions of the key. A key never reaches more than its owner can.
+Only the libraries and permissions of the key or the sign-in. It never reaches more than its owner can.
 
 **Can the agent delete or publish things on its own?**
 Approvals are human-only in the web app. Deleting needs the `delete` permission and a two-step confirmation. Grant `delete` rarely.

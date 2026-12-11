@@ -5,7 +5,7 @@ description: Use when the user wants to upload a file (video, image, PDF or HTML
 
 # Upload or replace a file
 
-File bytes never travel through a tool call. The server returns a ready-to-run command that uploads the file with the user's key from `STREAMING_APP_API_KEY`.
+File bytes never travel through a tool call. The server returns a ready-to-run command that uploads the file with the user's key from `STREAMING_APP_API_KEY`. This applies even when the client itself is signed in with OAuth: the command runs in the user's shell. If the variable is not set, tell the user to create a key under **MCP keys** in the app and set it; never ask them to paste the key into the chat.
 
 ## Steps
 

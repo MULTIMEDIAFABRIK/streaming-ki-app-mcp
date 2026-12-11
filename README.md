@@ -49,16 +49,11 @@ This repository contains everything an AI agent needs to work with the Streaming
 
 ## Quick start
 
-### 1. Get a key
+You need an account ([30-day trial](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=quickstart)). Connecting is a sign-in (OAuth): no key to copy.
 
-Get an account ([trial](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=quickstart)), open **MCP keys** in the app header, create a key with only the permissions you need and copy it. It is shown once.
+### Claude or ChatGPT (no install)
 
-```bash
-export STREAMING_APP_API_KEY="<paste your key here>"   # macOS, Linux
-```
-```powershell
-$env:STREAMING_APP_API_KEY = "<paste your key here>"  # Windows PowerShell
-```
+Add a custom connector with the URL `https://streaming-app.multimediafabrik.com/api/mcp` and sign in.
 
 ### Claude Code plugin (one command)
 
@@ -67,17 +62,17 @@ claude plugin marketplace add MULTIMEDIAFABRIK/streaming-ki-app-mcp
 claude plugin install streaming-ki-app@multimediafabrik
 ```
 
-This adds the MCP server and the four skills. In a session, try: *"List my libraries and show me the newest PDFs."*
+This adds the MCP server and the four skills. Run `/mcp`, choose *Authenticate* for `streaming-app` and sign in. Then try: *"List my libraries and show me the newest PDFs."*
 
 ### Claude Code without the plugin
 
 ```bash
-claude mcp add --transport http streaming-app https://streaming-app.multimediafabrik.com/api/mcp --header 'Authorization: Bearer ${STREAMING_APP_API_KEY}'
+claude mcp add --transport http streaming-app https://streaming-app.multimediafabrik.com/api/mcp
 ```
 
-### Cursor, Codex and other clients
+### Cursor, Codex, scripts and other clients
 
-Ready-to-copy configurations: [docs/en/connect.md](docs/en/connect.md).
+Codex signs in with OAuth too. Cursor and scripts use an API key from **MCP keys** in the app. Ready-to-copy configurations: [docs/en/connect.md](docs/en/connect.md).
 
 ## Included skills
 
