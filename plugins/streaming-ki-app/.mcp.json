@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "streaming-app": {
+      "type": "http",
+      "url": "https://streaming-app.multimediafabrik.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${STREAMING_APP_API_KEY}"
+      }
+    }
+  }
+}

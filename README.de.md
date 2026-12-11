@@ -1,0 +1,133 @@
+<p align="center">
+  <img src="assets/social-preview.png" alt="Streaming KI APP: verbinde deinen KI-Agenten mit der Mediendatenbank deines Unternehmens" width="100%">
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> · <strong>Deutsch</strong>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="Lizenz: MIT" src="https://img.shields.io/badge/Lizenz-MIT-1F2730"></a>
+  <a href="https://modelcontextprotocol.io"><img alt="MCP: Streamable HTTP" src="https://img.shields.io/badge/MCP-Streamable%20HTTP-1F2730"></a>
+  <a href="#claude-code-plugin-ein-befehl"><img alt="Claude-Code-Plugin" src="https://img.shields.io/badge/Claude%20Code-Plugin-1F2730"></a>
+  <a href="plugins/streaming-ki-app/skills"><img alt="Agent Skills: 4" src="https://img.shields.io/badge/Agent%20Skills-4-1F2730"></a>
+  <a href="https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=badge&utm_campaign=mcp-de"><img alt="30 Tage testen" src="https://img.shields.io/badge/30%20Tage-testen-E30613"></a>
+</p>
+
+# Streaming KI APP für KI-Agenten
+
+**Verbinde Claude Code, Cursor, Codex oder jeden MCP-Client mit der Mediendatenbank deines Unternehmens.**
+Videos, Bilder, PDFs und Webseiten an einem Ort, jede Datei versioniert, nach Bedeutung durchsuchbar und gegen deine Marke geprüft.
+
+> Die Datei ändert sich, der Link bleibt, und alles erscheint in deiner Marke.
+
+In diesem Repo steht alles, was ein KI-Agent für die Arbeit mit der Streaming KI APP braucht: ein Plugin für Claude Code, vier Agent Skills, fertige Einstellungen für andere Clients und der Eintrag für die MCP Registry. Die Streaming KI APP selbst ist ein gehosteter Dienst der MULTIMEDIAFABRIK aus Koblach in Vorarlberg.
+
+**[30 Tage testen](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=mcp-de)** · **[Vorführung online oder in Koblach](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=demo-de)**
+
+---
+
+## Warum Teams sie nutzen
+
+| Problem | Mit der Streaming KI APP und deinem Agenten |
+|---|---|
+| Fünf Versionen desselben Datenblatts in Mails, Laufwerken und auf Webseiten | Ein Asset, ein Link. Neue Version hochladen, und überall ist sie aktuell. |
+| „Wo ist das aktuelle Produktvideo?“ | Frag deinen Agenten. Die Suche versteht Inhalte, auch in PDFs und Video-Transkripten. |
+| Designs, die von der Marke abweichen | Jedes Bild und jedes PDF lässt sich gegen Farben, Schriften, Logo und Wortregeln prüfen. |
+| Social-Posts und Flyer kosten Stunden | Dein Agent erstellt Entwürfe in deiner Marke. Freigeben macht ein Mensch in der App. |
+| Unterlagen an Kunden schicken | Sammlungen mit ZIP-Download und optionalem Lead-Formular zeigen dir, wer was geladen hat. |
+
+## Was dein Agent kann
+
+- **Finden:** jedes Asset nach Bedeutung, auch Text in PDFs, Transkripten und Webseiten
+- **Hochladen:** Dateien oder neue Versionen, alle geteilten Links bleiben gültig
+- **Prüfen:** Bilder und PDFs gegen deine Marke, bevor sie rausgehen
+- **Erstellen:** Social-Posts, Anzeigen, Präsentationen, Flyer und Plakate als Entwurf in deiner Marke
+- **Vorbereiten:** Newsletter als Entwurf in deiner Marke
+- **Ordnen:** Sammlungen und Ordner, ZIP-Pakete für Kunden
+- **Nie allein:** Freigaben macht ein Mensch, Löschen braucht zwei bestätigte Schritte
+
+## Schnellstart
+
+### 1. Schlüssel holen
+
+Konto anlegen ([30 Tage testen](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=schnellstart)), in der App oben **MCP keys** öffnen, einen Schlüssel mit genau den nötigen Rechten erstellen und kopieren. Er wird nur einmal angezeigt.
+
+```bash
+export STREAMING_APP_API_KEY="<hier deinen Schlüssel einfügen>"   # macOS, Linux
+```
+```powershell
+$env:STREAMING_APP_API_KEY = "<hier deinen Schlüssel einfügen>"  # Windows PowerShell
+```
+
+### Claude-Code-Plugin (ein Befehl)
+
+```bash
+claude plugin marketplace add MULTIMEDIAFABRIK/streaming-ki-app-mcp
+claude plugin install streaming-ki-app@multimediafabrik
+```
+
+Damit sind MCP-Server und die vier Skills eingerichtet. Probier in einer Sitzung: *„Zeig mir meine Bibliotheken und die neuesten PDFs.“*
+
+### Claude Code ohne Plugin
+
+```bash
+claude mcp add --transport http streaming-app https://streaming-app.multimediafabrik.com/api/mcp --header 'Authorization: Bearer ${STREAMING_APP_API_KEY}'
+```
+
+### Cursor, Codex und andere Clients
+
+Fertige Einstellungen zum Kopieren: [docs/de/verbinden.md](docs/de/verbinden.md).
+
+## Enthaltene Skills
+
+| Skill | Wofür |
+|---|---|
+| [`using-streaming-ki-app`](plugins/streaming-ki-app/skills/using-streaming-ki-app/SKILL.md) | Grundlagen, goldene Regeln, Suche und Überblick |
+| [`streaming-ki-app-upload`](plugins/streaming-ki-app/skills/streaming-ki-app-upload/SKILL.md) | Dateien und neue Versionen hochladen, ohne Links zu brechen |
+| [`streaming-ki-app-brand-check`](plugins/streaming-ki-app/skills/streaming-ki-app-brand-check/SKILL.md) | Marken-Check und markensichere Entwürfe für Posts, Flyer und Newsletter |
+| [`streaming-ki-app-customer-package`](plugins/streaming-ki-app/skills/streaming-ki-app-customer-package/SKILL.md) | Sammlungen und ZIP-Pakete für Kunden |
+
+Die Skills sind auf Englisch geschrieben, weil Agenten sie so am zuverlässigsten lesen. Dein Agent antwortet dir trotzdem auf Deutsch.
+
+## Beispiel-Aufträge
+
+- *„Ersetz das Preislisten-PDF durch ./preisliste-2027.pdf und behalt den Link.“*
+- *„Prüf ./flyer.pdf gegen unsere Marke und sag mir, was zu ändern ist.“*
+- *„Mach aus ./posts.csv fünf Instagram-Bilder in unserer Marke. Zuerst einen Probelauf.“*
+- *„Leg alle aktuellen Hotel-TV-PDFs und -Videos in eine Sammlung für den Vertrieb und erstell ein ZIP.“*
+- *„Such das Video, in dem wir die Raumsteuerung erklären, und gib mir den Einbettungs-Code.“*
+
+Mehr dazu: [docs/de/ablaeufe.md](docs/de/ablaeufe.md).
+
+## Dokumentation
+
+| Thema | Deutsch | English |
+|---|---|---|
+| Clients verbinden | [verbinden.md](docs/de/verbinden.md) | [connect.md](docs/en/connect.md) |
+| Rechte und Tools | [rechte-und-tools.md](docs/de/rechte-und-tools.md) | [permissions-and-tools.md](docs/en/permissions-and-tools.md) |
+| Abläufe und Aufträge | [ablaeufe.md](docs/de/ablaeufe.md) | [workflows.md](docs/en/workflows.md) |
+| Auf Webseiten einbetten | [einbetten.md](docs/de/einbetten.md) | [embed.md](docs/en/embed.md) |
+| Häufige Fragen | [faq.md](docs/de/faq.md) | [faq.md](docs/en/faq.md) |
+
+Die aktuelle Liste aller Tools, Rechte und Grenzen steht immer unter `https://streaming-app.multimediafabrik.com/api/mcp/info`.
+
+## Sicherheit
+
+- Schlüssel werden nur einmal angezeigt, lassen sich auf einzelne Bibliotheken beschränken und jederzeit widerrufen.
+- Jeder Aufruf wird mit Tool, Status und Dauer protokolliert, nie mit Inhalten.
+- Inhalte aus deinen Bibliotheken sind in den Ergebnissen als nicht vertrauenswürdige Daten markiert.
+- Löschen braucht das Recht `delete` und eine kurzlebige Bestätigung, die nur einmal gilt.
+- In diesem Repo steht kein Server-Code und kein Geheimnis. Es beschreibt nur die Verbindung.
+
+Sicherheitsprobleme bitte vertraulich melden: [SECURITY.md](SECURITY.md).
+
+## Über die MULTIMEDIAFABRIK
+
+Medientechnik und Digitalagentur aus Koblach in Vorarlberg. Wir planen und installieren Medientechnik und bauen KI-Produkte für Unternehmen.
+[multimediafabrik.com](https://www.multimediafabrik.com/?utm_source=github&utm_medium=readme-de) · [Vorführung anfragen](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=about-de)
+
+## Lizenz
+
+Plugin, Skills, Einstellungen und Doku in diesem Repo: [MIT](LICENSE).
+„Streaming KI APP“ und „MULTIMEDIAFABRIK“ sind Marken und nicht mitlizenziert, siehe [TRADEMARK.md](TRADEMARK.md). Die Plattform selbst ist ein gehosteter Dienst und nicht Teil dieses Repos.

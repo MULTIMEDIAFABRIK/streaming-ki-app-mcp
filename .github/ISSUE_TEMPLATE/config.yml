@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Product, trial or demo · Produkt, Test oder Vorführung
+    url: https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=issue
+    about: Accounts, demos and everything about the Streaming KI APP itself. Konten, Vorführungen und alles zur Streaming KI APP.
+  - name: Security · Sicherheit
+    url: https://github.com/MULTIMEDIAFABRIK/streaming-ki-app-mcp/blob/main/SECURITY.md
+    about: Please report security problems privately. Sicherheitsprobleme bitte vertraulich melden.
