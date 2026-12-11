@@ -1,6 +1,6 @@
 ---
 name: using-streaming-ki-app
-description: Use for any work with the Streaming KI APP media library over MCP (server "streaming-app"): finding, reading, organizing or sharing videos, images, PDFs and hosted web pages, and for understanding permissions, brands and approvals. Start here before the focused workflow skills.
+description: Use for any work with the Streaming KI APP media library over MCP (server streaming-app), such as finding, reading, organizing or sharing videos, images, PDFs and hosted web pages, and for understanding permissions, brands and approvals. Start here before the focused workflow skills.
 ---
 
 # Using the Streaming KI APP
