@@ -29,7 +29,7 @@ The MCP server is called `streaming-app`. If its tools are missing, tell the use
 
 ## Bigger jobs
 
-For multi-step work use code mode: `search` to find tools, `docs` for TypeScript declarations, then one `execute` script. Destructive tools are not available inside code mode on purpose.
+For multi-step work you may write one `execute` script yourself (use `search` and `docs` to look up tool signatures). It runs in the server sandbox, never on the user's machine. Destructive tools are not available there on purpose.
 
 ## Focused skills
 

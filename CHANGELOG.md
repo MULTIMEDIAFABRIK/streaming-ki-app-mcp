@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 (2026-12-11)
+
+- Upload skill: the agent no longer runs upload commands itself. It points to the upload in the web app or shows the prepared command for the user to run
+- Using skill: code mode clarified (runs in the server sandbox)
+
 ## 1.0.1 (2026-12-11)
 
 - Sign-in with OAuth is now the recommended way to connect (Claude, ChatGPT, Claude Code, Codex)
