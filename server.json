@@ -8,7 +8,7 @@
     "source": "github"
   },
   "websiteUrl": "https://www.multimediafabrik.com/streaming-ki-app/",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
@@ -16,8 +16,8 @@
       "headers": [
         {
           "name": "X-Api-Key",
-          "description": "API key from MCP keys in the Streaming KI APP",
-          "isRequired": true,
+          "description": "Optional API key from MCP keys in the app. Without it, clients sign in with OAuth.",
+          "isRequired": false,
           "isSecret": true
         }
       ]

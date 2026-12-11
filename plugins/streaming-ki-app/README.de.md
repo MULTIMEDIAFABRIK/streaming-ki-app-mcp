@@ -7,7 +7,7 @@ Verbindet KI-Agenten über den gehosteten MCP-Server unter `https://streaming-ap
 | Datei | Zweck |
 |---|---|
 | `.claude-plugin/plugin.json` | Plugin-Manifest für Claude Code |
-| `.mcp.json` | MCP-Server für Claude Code, Schlüssel aus `STREAMING_APP_API_KEY` |
+| `.mcp.json` | MCP-Server für Claude Code, Anmeldung per OAuth (`/mcp`, *Authenticate*) |
 | `plugin.json` | [Agent-Plugins](https://agent-plugins.org)-Manifest |
 | `mcp.json` | MCP-Angabe nach Agent Plugins (nur Adresse, die Anmeldung macht dein Client) |
 | `skills/` | Vier Agent Skills |
@@ -19,4 +19,4 @@ claude plugin marketplace add MULTIMEDIAFABRIK/streaming-ki-app-mcp
 claude plugin install streaming-ki-app@multimediafabrik
 ```
 
-Das Plugin verbindet sich nur mit `streaming-app.multimediafabrik.com`. Lesende, schreibende und löschende Tools wirken auf die Bibliotheken, die dein Schlüssel erlaubt. Fang deshalb mit einem Schlüssel an, der nur `read` hat.
+Das Plugin verbindet sich nur mit `streaming-app.multimediafabrik.com`. Lesende, schreibende und löschende Tools wirken auf die Bibliotheken und Rechte, die du bei der Anmeldung freigibst. Fang deshalb mit `read` an.
