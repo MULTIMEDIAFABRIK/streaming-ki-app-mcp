@@ -1,0 +1,9 @@
+{
+  "name": "streaming-ki-app-mcp",
+  "private": true,
+  "description": "Plugin, Agent Skills and connection guides for the Streaming KI APP MCP server.",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  }
+}

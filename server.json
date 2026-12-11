@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.multimediafabrik/streaming-ki-app",
+  "title": "Streaming KI APP",
+  "description": "Versioned media library for companies: videos, images, PDFs, web pages, brand checks.",
+  "repository": {
+    "url": "https://github.com/MULTIMEDIAFABRIK/streaming-ki-app-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.multimediafabrik.com/streaming-ki-app/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://streaming-app.multimediafabrik.com/api/mcp",
+      "headers": [
+        {
+          "name": "X-Api-Key",
+          "description": "API key from MCP keys in the Streaming KI APP",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

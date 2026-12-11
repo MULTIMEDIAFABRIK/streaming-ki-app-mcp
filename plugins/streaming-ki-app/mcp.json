@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "streaming-app": {
+      "type": "streamable-http",
+      "url": "https://streaming-app.multimediafabrik.com/api/mcp"
+    }
+  }
+}

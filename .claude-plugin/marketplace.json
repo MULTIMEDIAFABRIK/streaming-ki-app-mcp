@@ -1,0 +1,15 @@
+{
+  "name": "multimediafabrik",
+  "description": "Official MULTIMEDIAFABRIK plugins for AI agents: connect Claude Code to the Streaming KI APP media library.",
+  "owner": {
+    "name": "MULTIMEDIAFABRIK",
+    "url": "https://www.multimediafabrik.com"
+  },
+  "plugins": [
+    {
+      "name": "streaming-ki-app",
+      "source": "./plugins/streaming-ki-app",
+      "description": "Find, upload, version, organize and brand-check videos, images, PDFs and web pages in the Streaming KI APP from your AI agent."
+    }
+  ]
+}
