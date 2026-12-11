@@ -9,5 +9,14 @@
   "homepage": "https://www.multimediafabrik.com/streaming-ki-app/",
   "repository": "https://github.com/MULTIMEDIAFABRIK/streaming-ki-app-mcp",
   "license": "MIT",
-  "keywords": ["streaming-ki-app", "media-library", "digital-asset-management", "video", "pdf", "brand", "mcp"]
+  "keywords": [
+    "streaming-ki-app",
+    "media-library",
+    "digital-asset-management",
+    "video",
+    "pdf",
+    "brand",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://www.multimediafabrik.com/datenschutz/"
 }
