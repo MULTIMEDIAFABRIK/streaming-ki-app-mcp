@@ -29,6 +29,9 @@ This repository contains everything an AI agent needs to work with the Streaming
 
 ## See it
 
+<p align="center"><img src="assets/demo.gif" alt="Demo: switching between videos, PDFs, images and web pages, and the version list of a video" width="100%"></p>
+<p align="center"><sub>Video, PDF, image and web page items in one library, with versions that keep the link.</sub></p>
+
 <p align="center">
   <a href="https://streaming-app.multimediafabrik.com/delivery/f1557f7a-6abe-40a5-86fa-2c3008c67ff4"><img src="https://vz-89de0fc0-5fa.b-cdn.net/298a8c63-2ecd-4908-bf58-1ac4b8f5aa22/thumbnail_e12c3e4e.jpg" alt="Product video: Streaming KI APP in 1:45 minutes" width="48%"></a>
   <a href="https://streaming-app.multimediafabrik.com/asset/72923d96-e981-44cf-ba40-47814c234674"><img src="https://stream.multimediafabrik.com/241164/72923d96-e981-44cf-ba40-47814c234674/13/thumbs/thumb-b3d25dd0-b054-46dc-bec1-af51b9dfddd3.webp" alt="Product overview PDF, 4 pages" width="48%"></a>

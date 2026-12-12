@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (unreleased)
+
+- README: animated demo of the library (videos, PDFs, images, web pages, versions)
+
 ## 1.1.0 (2026-12-11)
 
 - README (English and German): new section with the product video, the 4-page overview PDF and app screenshots
