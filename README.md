@@ -27,6 +27,32 @@ This repository contains everything an AI agent needs to work with the Streaming
 
 ---
 
+## See it
+
+<p align="center">
+  <a href="https://streaming-app.multimediafabrik.com/delivery/f1557f7a-6abe-40a5-86fa-2c3008c67ff4"><img src="https://vz-89de0fc0-5fa.b-cdn.net/298a8c63-2ecd-4908-bf58-1ac4b8f5aa22/thumbnail_e12c3e4e.jpg" alt="Product video: Streaming KI APP in 1:45 minutes" width="48%"></a>
+  <a href="https://streaming-app.multimediafabrik.com/asset/72923d96-e981-44cf-ba40-47814c234674"><img src="https://stream.multimediafabrik.com/241164/72923d96-e981-44cf-ba40-47814c234674/13/thumbs/thumb-b3d25dd0-b054-46dc-bec1-af51b9dfddd3.webp" alt="Product overview PDF, 4 pages" width="48%"></a>
+</p>
+<p align="center"><sub><a href="https://streaming-app.multimediafabrik.com/delivery/f1557f7a-6abe-40a5-86fa-2c3008c67ff4">Watch the product video (1:45)</a> · <a href="https://streaming-app.multimediafabrik.com/asset/72923d96-e981-44cf-ba40-47814c234674">Read the 4-page overview (PDF)</a></sub></p>
+
+The library: videos, images, PDFs and web pages in one place, with versions and tags.
+
+<p align="center"><img src="assets/screenshots/library-grid.jpg" alt="Library view with videos, versions, tags and collections" width="100%"></p>
+
+The brand guidelines page: logos, colors, fonts and tone that your agent checks drafts against.
+
+<p align="center"><img src="assets/screenshots/brand-guidelines-logos.jpg" alt="Brand guidelines page with logo variants and download buttons" width="100%"></p>
+
+Every file keeps its versions. Upload a new one, pick which version is active, and the public link stays the same.
+
+<p align="center"><img src="assets/screenshots/versions-active-link.jpg" alt="Version list of a PDF with the active version marked and a New version button" width="100%"></p>
+
+PDFs, videos, images and web pages open in a detail view with description, tags and the original file.
+
+<p align="center"><img src="assets/screenshots/pdf-detail.jpg" alt="PDF detail view with page preview, description and tags" width="100%"></p>
+
+---
+
 ## Why teams use it
 
 | Problem | With the Streaming KI APP and your agent |
