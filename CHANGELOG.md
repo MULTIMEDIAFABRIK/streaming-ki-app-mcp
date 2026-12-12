@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 (2026-12-11)
+
+- README (English and German): new section with the product video, the 4-page overview PDF and app screenshots
+- No changes to the plugin, skills or connection settings
+
 ## 1.0.2 (2026-12-11)
 
 - Upload skill: the agent no longer runs upload commands itself. It points to the upload in the web app or shows the prepared command for the user to run

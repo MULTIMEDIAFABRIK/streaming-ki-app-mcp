@@ -27,6 +27,32 @@ In diesem Repo steht alles, was ein KI-Agent für die Arbeit mit der Streaming K
 
 ---
 
+## So sieht es aus
+
+<p align="center">
+  <a href="https://streaming-app.multimediafabrik.com/delivery/f1557f7a-6abe-40a5-86fa-2c3008c67ff4"><img src="https://vz-89de0fc0-5fa.b-cdn.net/298a8c63-2ecd-4908-bf58-1ac4b8f5aa22/thumbnail_e12c3e4e.jpg" alt="Produktvideo: Streaming KI APP in 1:45 Minuten" width="48%"></a>
+  <a href="https://streaming-app.multimediafabrik.com/asset/72923d96-e981-44cf-ba40-47814c234674"><img src="https://stream.multimediafabrik.com/241164/72923d96-e981-44cf-ba40-47814c234674/13/thumbs/thumb-b3d25dd0-b054-46dc-bec1-af51b9dfddd3.webp" alt="Produktübersicht als PDF, 4 Seiten" width="48%"></a>
+</p>
+<p align="center"><sub><a href="https://streaming-app.multimediafabrik.com/delivery/f1557f7a-6abe-40a5-86fa-2c3008c67ff4">Produktvideo ansehen (1:45)</a> · <a href="https://streaming-app.multimediafabrik.com/asset/72923d96-e981-44cf-ba40-47814c234674">Vierseiter lesen (PDF)</a></sub></p>
+
+Die Bibliothek: Videos, Bilder, PDFs und Webseiten an einem Ort, mit Versionen und Tags.
+
+<p align="center"><img src="assets/screenshots/library-grid.jpg" alt="Bibliothek mit Videos, Versionen, Tags und Sammlungen" width="100%"></p>
+
+Die Markenseite: Logos, Farben, Schriften und Tonalität, gegen die dein Agent Entwürfe prüft.
+
+<p align="center"><img src="assets/screenshots/brand-guidelines-logos.jpg" alt="Markenseite mit Logo-Varianten und Download-Buttons" width="100%"></p>
+
+Jede Datei behält ihre Versionen. Du lädst eine neue hoch, wählst die aktive Version, und der öffentliche Link bleibt gleich.
+
+<p align="center"><img src="assets/screenshots/versions-active-link.jpg" alt="Versionsliste eines PDFs mit markierter aktiver Version und Button Neue Version" width="100%"></p>
+
+PDFs, Videos, Bilder und Webseiten öffnen sich in einer Detailansicht mit Beschreibung, Tags und Originaldatei.
+
+<p align="center"><img src="assets/screenshots/pdf-detail.jpg" alt="PDF-Detailansicht mit Seitenvorschau, Beschreibung und Tags" width="100%"></p>
+
+---
+
 ## Warum Teams sie nutzen
 
 | Problem | Mit der Streaming KI APP und deinem Agenten |
