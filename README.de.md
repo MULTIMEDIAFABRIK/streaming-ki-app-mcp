@@ -11,7 +11,7 @@
   <a href="https://modelcontextprotocol.io"><img alt="MCP: Streamable HTTP" src="https://img.shields.io/badge/MCP-Streamable%20HTTP-1F2730"></a>
   <a href="#claude-code-plugin-ein-befehl"><img alt="Claude-Code-Plugin" src="https://img.shields.io/badge/Claude%20Code-Plugin-1F2730"></a>
   <a href="plugins/streaming-ki-app/skills"><img alt="Agent Skills: 4" src="https://img.shields.io/badge/Agent%20Skills-4-1F2730"></a>
-  <a href="https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=badge&utm_campaign=mcp-de"><img alt="30 Tage testen" src="https://img.shields.io/badge/30%20Tage-testen-E30613"></a>
+  <a href="https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=badge&utm_campaign=mcp-de"><img alt="30 Tage testen" src="https://img.shields.io/badge/30%20Tage-testen-E30613"></a>
 </p>
 
 # Streaming KI APP für KI-Agenten
@@ -23,7 +23,7 @@ Videos, Bilder, PDFs und Webseiten an einem Ort, jede Datei versioniert, nach Be
 
 In diesem Repo steht alles, was ein KI-Agent für die Arbeit mit der Streaming KI APP braucht: ein Plugin für Claude Code, vier Agent Skills, fertige Einstellungen für andere Clients und der Eintrag für die MCP Registry. Die Streaming KI APP selbst ist ein gehosteter Dienst der MULTIMEDIAFABRIK aus Koblach in Vorarlberg.
 
-**[30 Tage testen](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=mcp-de)** · **[Vorführung online oder in Koblach](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=demo-de)**
+**[30 Tage testen](https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=readme&utm_campaign=mcp-de)** · **[Vorführung online oder in Koblach](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=demo-de)**
 
 ---
 
@@ -78,7 +78,7 @@ PDFs, Videos, Bilder und Webseiten öffnen sich in einer Detailansicht mit Besch
 
 ## Schnellstart
 
-Du brauchst ein Konto ([30 Tage testen](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=schnellstart)). Verbinden ist eine Anmeldung (OAuth), kein Schlüssel zum Kopieren.
+Du brauchst ein Konto ([30 Tage testen](https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=readme&utm_campaign=schnellstart)). Verbinden ist eine Anmeldung (OAuth), kein Schlüssel zum Kopieren.
 
 ### Claude oder ChatGPT (ohne Installation)
 

@@ -11,7 +11,7 @@
   <a href="https://modelcontextprotocol.io"><img alt="MCP: Streamable HTTP" src="https://img.shields.io/badge/MCP-Streamable%20HTTP-1F2730"></a>
   <a href="#claude-code-plugin-one-command"><img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-1F2730"></a>
   <a href="plugins/streaming-ki-app/skills"><img alt="Agent Skills: 4" src="https://img.shields.io/badge/Agent%20Skills-4-1F2730"></a>
-  <a href="https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=badge&utm_campaign=mcp"><img alt="30-day trial" src="https://img.shields.io/badge/30--day%20trial-request-E30613"></a>
+  <a href="https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=badge&utm_campaign=mcp"><img alt="30-day trial" src="https://img.shields.io/badge/30--day-trial-E30613"></a>
 </p>
 
 # Streaming KI APP for AI agents
@@ -23,7 +23,7 @@ Videos, images, PDFs and web pages in one place, every file versioned, searchabl
 
 This repository contains everything an AI agent needs to work with the Streaming KI APP: a Claude Code plugin, four Agent Skills, ready-to-copy configurations for other clients and a listing for the MCP Registry. The Streaming KI APP itself is a hosted service by MULTIMEDIAFABRIK from Koblach, Austria.
 
-**[Request a 30-day trial](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=mcp)** · **[Book a demo, online or in Koblach](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=demo)**
+**[Start a 30-day trial](https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=readme&utm_campaign=mcp)** · **[Book a demo, online or in Koblach](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=demo)**
 
 ---
 
@@ -78,7 +78,7 @@ PDFs, videos, images and web pages open in a detail view with description, tags 
 
 ## Quick start
 
-You need an account ([30-day trial](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=quickstart)). Connecting is a sign-in (OAuth): no key to copy.
+You need an account ([30-day trial](https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=readme&utm_campaign=quickstart)). Connecting is a sign-in (OAuth): no key to copy.
 
 ### Claude or ChatGPT (no install)
 

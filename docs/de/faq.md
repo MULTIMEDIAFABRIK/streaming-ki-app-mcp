@@ -21,4 +21,4 @@ Freigaben macht nur ein Mensch in der App. Löschen braucht das Recht `delete` u
 Mach ein Issue in diesem Repo auf. Fragen zum Produkt gehen über das [Anfrage-Formular](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=faq-de).
 
 **Wie bekomme ich ein Konto?**
-[30 Tage testen](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=faq-de&utm_campaign=trial) oder eine Vorführung anfragen, online oder in Koblach.
+[30 Tage testen](https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=faq-de&utm_campaign=trial) oder eine Vorführung anfragen, online oder in Koblach.

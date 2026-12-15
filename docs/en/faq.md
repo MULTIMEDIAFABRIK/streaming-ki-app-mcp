@@ -21,4 +21,4 @@ Approvals are human-only in the web app. Deleting needs the `delete` permission 
 Open an issue in this repository. Product questions go to the [request form](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=faq).
 
 **How do I get an account?**
-[Request a 30-day trial](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=faq&utm_campaign=trial) or a demo, online or in Koblach.
+[Start a 30-day trial](https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=faq&utm_campaign=trial) or a demo, online or in Koblach.
