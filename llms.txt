@@ -5,7 +5,8 @@
 - MCP endpoint: https://streaming-app.multimediafabrik.com/api/mcp (Streamable HTTP, API key header)
 - Tool and limit list: https://streaming-app.multimediafabrik.com/api/mcp/info
 - Claude Code: `claude plugin marketplace add MULTIMEDIAFABRIK/streaming-ki-app-mcp` then `claude plugin install streaming-ki-app@multimediafabrik`
-- Trial and demo: https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/
+- Trial: https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=llms
+- Demo: https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/
 
 ## Docs
 - [Connect (EN)](docs/en/connect.md)
