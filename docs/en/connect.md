@@ -133,4 +133,4 @@ Ask your agent: *"Call list_libraries and tell me which permissions my key has."
 | 429 | Rate limit. Limits per minute are listed at `/api/mcp/info`. |
 | Tools missing after plugin install | Start a new session or run `/reload-plugins`. Run `/mcp` and authenticate `streaming-app`. |
 
-No account yet? [Request a 30-day trial](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=docs&utm_campaign=connect).
+No account yet? [Start a 30-day trial](https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=docs&utm_campaign=connect).

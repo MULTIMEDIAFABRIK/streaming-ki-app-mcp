@@ -133,4 +133,4 @@ Frag deinen Agenten: *„Ruf list_libraries auf und sag mir, welche Rechte mein 
 | 429 | Aufruf-Grenze erreicht. Die Grenzen pro Minute stehen unter `/api/mcp/info`. |
 | Tools fehlen nach der Plugin-Installation | Neue Sitzung starten oder `/reload-plugins` ausführen. `/mcp` ausführen und `streaming-app` anmelden. |
 
-Noch kein Konto? [30 Tage testen](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=docs&utm_campaign=verbinden).
+Noch kein Konto? [30 Tage testen](https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=docs&utm_campaign=verbinden).
