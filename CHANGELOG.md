@@ -1,7 +1,11 @@
 # Changelog
 
-## 1.1.1 (unreleased)
+## 1.2.0 (2026-12-18)
 
+- Expanded `using-streaming-ki-app` with an optional tour, a customer meeting workflow and six references including German prompts.
+- Kept the other three skills as compatibility pointers for one release.
+- Documented private collections, user-run uploads, human publication and draft-only newsletters. The SRT workflow remains inactive pending a fix.
+- Added validation of stable tool names in skills and references and tightened the description length check.
 - README: animated demo of the library (videos, PDFs, images, web pages, versions)
 
 ## 1.1.0 (2026-12-11)

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "streaming-ki-app",
-  "version": "1.1.0",
-  "description": "Find, upload, version, organize and brand-check videos, images, PDFs and web pages in the Streaming KI APP from your AI agent.",
+  "version": "1.2.0",
+  "description": "Find, upload, version, organize and brand-check videos, images, PDFs and web pages in the Streaming KI APP.",
   "author": {
     "name": "MULTIMEDIAFABRIK",
     "url": "https://www.multimediafabrik.com"

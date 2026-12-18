@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/social-preview.png" alt="Streaming KI APP: connect your AI agent to your company's media library" width="100%">
+  <img src="assets/social-preview.png" alt="Streaming KI APP: connect your agent to your company's media library" width="100%">
 </p>
 
 <p align="center">
@@ -10,18 +10,18 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-1F2730"></a>
   <a href="https://modelcontextprotocol.io"><img alt="MCP: Streamable HTTP" src="https://img.shields.io/badge/MCP-Streamable%20HTTP-1F2730"></a>
   <a href="#claude-code-plugin-one-command"><img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-1F2730"></a>
-  <a href="plugins/streaming-ki-app/skills"><img alt="Agent Skills: 4" src="https://img.shields.io/badge/Agent%20Skills-4-1F2730"></a>
+  <a href="plugins/streaming-ki-app/skills"><img alt="4 Agent Skills" src="https://img.shields.io/badge/Agent%20Skills-4-1F2730"></a>
   <a href="https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=badge&utm_campaign=mcp"><img alt="30-day trial" src="https://img.shields.io/badge/30--day-trial-E30613"></a>
 </p>
 
-# Streaming KI APP for AI agents
+# Streaming KI APP for agents
 
 **Connect Claude Code, Cursor, Codex or any MCP client to your company's media library.**
 Videos, images, PDFs and web pages in one place, every file versioned, searchable by meaning and checked against your brand.
 
 > The file changes, the link stays, and everything appears in your brand.
 
-This repository contains everything an AI agent needs to work with the Streaming KI APP: a Claude Code plugin, four Agent Skills, ready-to-copy configurations for other clients and a listing for the MCP Registry. The Streaming KI APP itself is a hosted service by MULTIMEDIAFABRIK from Koblach, Austria.
+This repository contains everything an agent needs to work with the Streaming KI APP: a plugin, four Agent Skills, ready-to-copy configurations for other clients and a listing for the MCP Registry. The Streaming KI APP itself is a hosted service by MULTIMEDIAFABRIK from Koblach, Austria.
 
 **[Start a 30-day trial](https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=readme&utm_campaign=mcp)** · **[Book a demo, online or in Koblach](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=demo)**
 
@@ -91,7 +91,7 @@ claude plugin marketplace add MULTIMEDIAFABRIK/streaming-ki-app-mcp
 claude plugin install streaming-ki-app@multimediafabrik
 ```
 
-This adds the MCP server and the four skills. Run `/mcp`, choose *Authenticate* for `streaming-app` and sign in. Then try: *"List my libraries and show me the newest PDFs."*
+This adds the MCP server and the four skills. Run `/mcp`, choose **Authenticate** for `streaming-app` and sign in. Then try: "List my libraries and show me the newest PDFs."
 
 ### Claude Code without the plugin
 
@@ -107,22 +107,22 @@ Codex signs in with OAuth too. Cursor and scripts use an API key from **MCP keys
 
 | Skill | Use it for |
 |---|---|
-| [`using-streaming-ki-app`](plugins/streaming-ki-app/skills/using-streaming-ki-app/SKILL.md) | Concepts, golden rules, search and orientation |
-| [`streaming-ki-app-upload`](plugins/streaming-ki-app/skills/streaming-ki-app-upload/SKILL.md) | Uploading files and new versions without breaking links |
-| [`streaming-ki-app-brand-check`](plugins/streaming-ki-app/skills/streaming-ki-app-brand-check/SKILL.md) | Brand checks and brand-safe drafts of posts, flyers and newsletters |
-| [`streaming-ki-app-customer-package`](plugins/streaming-ki-app/skills/streaming-ki-app-customer-package/SKILL.md) | Collections and ZIP packages for customers |
+| [`using-streaming-ki-app`](plugins/streaming-ki-app/skills/using-streaming-ki-app/SKILL.md) | Main skill for the tour, search and all workflows |
+| [`streaming-ki-app-upload`](plugins/streaming-ki-app/skills/streaming-ki-app-upload/SKILL.md) | Shortcut to uploads and replacements |
+| [`streaming-ki-app-brand-check`](plugins/streaming-ki-app/skills/streaming-ki-app-brand-check/SKILL.md) | Shortcut to brand checks and drafts |
+| [`streaming-ki-app-customer-package`](plugins/streaming-ki-app/skills/streaming-ki-app-customer-package/SKILL.md) | Shortcut to private collections and ZIP packages |
 
-Agents that read Agent Skills (`SKILL.md`) can use them without the plugin: copy the folders into the agent's skills directory.
+Version 1.2.0 includes four skills. The three shortcuts remain for one release. When installing skills manually, include the main skill with its entire `references` folder.
 
-## Example prompts
+## Example prompts for a customer meeting
 
-- *"Replace the price list PDF with ./pricelist-2027.pdf and keep the link."*
-- *"Check ./flyer.pdf against our brand and list what to fix."*
-- *"Render these five posts from ./posts.csv as Instagram images in our brand. Dry run first."*
-- *"Put all current hotel TV PDFs and videos into a collection for our sales team and create a ZIP."*
-- *"Find the video where we explain the room control and give me the embed code."*
+The tour starts only when you ask "Show me what you can do." You can also go straight to the meeting.
 
-More: [docs/en/workflows.md](docs/en/workflows.md).
+1. "Find the strongest scene showing the LED wall with a full audience. Give me the link and jump time."
+2. "Check the meeting brochure against our brand."
+3. "Put the film and brochure in a new private collection and show it to me."
+
+[More prompts](plugins/streaming-ki-app/skills/using-streaming-ki-app/references/prompts.md) · [Workflows](docs/en/workflows.md)
 
 ## Documentation
 
@@ -148,7 +148,7 @@ Report security issues privately: [SECURITY.md](SECURITY.md).
 
 ## About MULTIMEDIAFABRIK
 
-Media technology and digital agency from Koblach, Vorarlberg, Austria. We plan and install media technology and build AI products for companies.
+Media technology and digital agency from Koblach, Vorarlberg, Austria. We plan and install media technology and build digital products for companies.
 [multimediafabrik.com](https://www.multimediafabrik.com/?utm_source=github&utm_medium=readme) · [Request a demo](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=readme&utm_campaign=about)
 
 ## License

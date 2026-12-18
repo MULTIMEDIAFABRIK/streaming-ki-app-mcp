@@ -10,7 +10,7 @@
   <a href="LICENSE"><img alt="Lizenz: MIT" src="https://img.shields.io/badge/Lizenz-MIT-1F2730"></a>
   <a href="https://modelcontextprotocol.io"><img alt="MCP: Streamable HTTP" src="https://img.shields.io/badge/MCP-Streamable%20HTTP-1F2730"></a>
   <a href="#claude-code-plugin-ein-befehl"><img alt="Claude-Code-Plugin" src="https://img.shields.io/badge/Claude%20Code-Plugin-1F2730"></a>
-  <a href="plugins/streaming-ki-app/skills"><img alt="Agent Skills: 4" src="https://img.shields.io/badge/Agent%20Skills-4-1F2730"></a>
+  <a href="plugins/streaming-ki-app/skills"><img alt="4 Skills" src="https://img.shields.io/badge/Agent%20Skills-4-1F2730"></a>
   <a href="https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=badge&utm_campaign=mcp-de"><img alt="30 Tage testen" src="https://img.shields.io/badge/30%20Tage-testen-E30613"></a>
 </p>
 
@@ -91,7 +91,7 @@ claude plugin marketplace add MULTIMEDIAFABRIK/streaming-ki-app-mcp
 claude plugin install streaming-ki-app@multimediafabrik
 ```
 
-Damit sind MCP-Server und die vier Skills eingerichtet. `/mcp` ausführen, bei `streaming-app` *Authenticate* wählen und anmelden. Dann probier: *„Zeig mir meine Bibliotheken und die neuesten PDFs.“*
+Damit sind MCP-Server und die vier Skills eingerichtet. `/mcp` ausführen, bei `streaming-app` **Authenticate** wählen und anmelden. Dann probier: „Zeig mir meine Bibliotheken und die neuesten PDFs.“
 
 ### Claude Code ohne Plugin
 
@@ -107,22 +107,22 @@ Codex meldet sich ebenfalls per OAuth an. Cursor und Skripte nutzen einen API-Sc
 
 | Skill | Wofür |
 |---|---|
-| [`using-streaming-ki-app`](plugins/streaming-ki-app/skills/using-streaming-ki-app/SKILL.md) | Grundlagen, goldene Regeln, Suche und Überblick |
-| [`streaming-ki-app-upload`](plugins/streaming-ki-app/skills/streaming-ki-app-upload/SKILL.md) | Dateien und neue Versionen hochladen, ohne Links zu brechen |
-| [`streaming-ki-app-brand-check`](plugins/streaming-ki-app/skills/streaming-ki-app-brand-check/SKILL.md) | Marken-Check und markensichere Entwürfe für Posts, Flyer und Newsletter |
-| [`streaming-ki-app-customer-package`](plugins/streaming-ki-app/skills/streaming-ki-app-customer-package/SKILL.md) | Sammlungen und ZIP-Pakete für Kunden |
+| [`using-streaming-ki-app`](plugins/streaming-ki-app/skills/using-streaming-ki-app/SKILL.md) | Hauptskill für Tour, Suche und alle Abläufe |
+| [`streaming-ki-app-upload`](plugins/streaming-ki-app/skills/streaming-ki-app-upload/SKILL.md) | Verweis auf Uploads und neue Versionen |
+| [`streaming-ki-app-brand-check`](plugins/streaming-ki-app/skills/streaming-ki-app-brand-check/SKILL.md) | Verweis auf Markenprüfung und Entwürfe |
+| [`streaming-ki-app-customer-package`](plugins/streaming-ki-app/skills/streaming-ki-app-customer-package/SKILL.md) | Verweis auf private Sammlungen und ZIP-Pakete |
 
-Die Skills sind auf Englisch geschrieben, weil Agenten sie so am zuverlässigsten lesen. Dein Agent antwortet dir trotzdem auf Deutsch.
+Version 1.2.0 enthält vier Skills. Die drei bisherigen Spezialskills verweisen für diese Version auf den Hauptskill. Wenn du die Skills einzeln installierst, kopiere den Hauptskill samt Ordner `references` mit.
 
-## Beispiel-Aufträge
+## Beispiel für deinen Kundentermin
 
-- *„Ersetz das Preislisten-PDF durch ./preisliste-2027.pdf und behalt den Link.“*
-- *„Prüf ./flyer.pdf gegen unsere Marke und sag mir, was zu ändern ist.“*
-- *„Mach aus ./posts.csv fünf Instagram-Bilder in unserer Marke. Zuerst einen Probelauf.“*
-- *„Leg alle aktuellen Hotel-TV-PDFs und -Videos in eine Sammlung für den Vertrieb und erstell ein ZIP.“*
-- *„Such das Video, in dem wir die Raumsteuerung erklären, und gib mir den Einbettungs-Code.“*
+Die Tour startet nur auf Wunsch mit „Zeig mir, was du kannst“. Du kannst auch direkt loslegen.
 
-Mehr dazu: [docs/de/ablaeufe.md](docs/de/ablaeufe.md).
+1. „Such die stärkste Filmszene mit der LED-Wand vor vollem Publikum. Gib mir den Link und die Sprungzeit.“
+2. „Prüf die Broschüre für den Termin auf unsere Markenregeln.“
+3. „Leg Film und Broschüre in eine neue private Sammlung und zeig sie mir.“
+
+[Tour und weitere Aufträge](plugins/streaming-ki-app/skills/using-streaming-ki-app/references/de.md) · [Abläufe](docs/de/ablaeufe.md)
 
 ## Dokumentation
 
