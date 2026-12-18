@@ -30,7 +30,7 @@ codex mcp add streaming-app --url https://streaming-app.multimediafabrik.com/api
 codex mcp login streaming-app
 ```
 
-Uploading files from your shell (`publish_asset`) still uses `STREAMING_APP_API_KEY`, because the upload command runs outside the AI client. Set the key once if you want your agent to upload.
+For a prepared shell upload, set `STREAMING_APP_API_KEY` locally. Only you run the command. Never share the key in chat.
 
 ## API key
 

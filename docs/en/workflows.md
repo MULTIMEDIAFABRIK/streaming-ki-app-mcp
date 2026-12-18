@@ -2,7 +2,17 @@
 
 [Deutsch](../de/ablaeufe.md)
 
-Each example shows a prompt and the tool sequence a well-behaved agent uses. The plugin's skills teach these sequences.
+The [main skill](../../plugins/streaming-ki-app/skills/using-streaming-ki-app/SKILL.md) covers all workflows. Ask "Show me what you can do" to start the optional read-only tour of your account, a timed video hit, a brand check and a collection.
+
+## Prepare a customer meeting
+
+> "Find the scene showing the LED wall with a full audience."
+
+The agent checks access with `list_libraries` and looks for the scene. For content search (today `search_content`), the tool description wins over this text. Expect one result sentence, a list of up to five hits and one next step. The agent flags missing jump times.
+
+> "Check the brochure against our brand, put it and the chosen film in a new private collection and show me the collection."
+
+The agent checks the brochure, creates the private collection and verifies its contents. You see the film with its jump time and the brochure. Only people approve and publish in the web app.
 
 ## 1. Find the current version of a document
 
@@ -14,31 +24,31 @@ Each example shows a prompt and the tool sequence a well-behaved agent uses. The
 
 > "Replace the PDF 'Price list 2027' with ./pricelist.pdf."
 
-`search_content` → `publish_asset` (prepare, `id` of the existing item, file name, MIME type, size) → run the returned command → `publish_asset` (finish, brand check).
+Choose the existing file in the app and upload a new version. For a prepared upload, only you run the command. Confirm the transfer afterwards. Keep keys out of chat.
 
 ## 3. Check a design against the brand
 
 > "Check ./flyer.pdf against our brand."
 
-Upload or pick the asset → `check_asset_against_brand` → findings by severity: colors, fonts, wording, page count.
+Select the asset, read the brand with `get_brand` and run `check_asset_against_brand`. Review the most important finding and a concrete fix first.
 
 ## 4. Social post series from a spreadsheet
 
 > "Render the five posts from ./posts.csv as Instagram images in our brand. Dry run first."
 
-`get_brand` → `list_layout_templates` → `render_layout_series` with `dryRun: true` → fix findings → render → each result waits for approval in the web app.
+Choose the brand and template, review the dry run and correct any issues. Each result remains a draft.
 
 ## 5. Customer package
 
 > "Put all current hotel TV PDFs and videos into a collection 'Hotel TV, Sales' and create a ZIP."
 
-`search_content` → `create_collection` → `add_items_to_collection` → `create_collection_zip` → `get_zip_job`.
+Review the selection. The agent adds missing items to the requested private collection or creates it privately, then checks the ZIP before returning its link.
 
 ## 6. Newsletter draft
 
 > "Prepare a newsletter draft about our new LED wall with the three newest photos."
 
-`get_brand` → `list_newsletter_blocks` → `render_newsletter` → `submit_for_review`. A person approves it in the web app.
+The agent reads the brand, selects suitable blocks and shows a draft. It never sends newsletters.
 
 ## 7. Embed code for a website
 

@@ -8,6 +8,19 @@ const readJson = (p) => {
   try { return JSON.parse(readFileSync(p, "utf8")); } catch (e) { fail(`${p}: invalid JSON (${e.message})`); return null; }
 };
 
+const stableTools = new Set([
+  "list_libraries", "get_account_status", "search_content", "list_items", "get_item",
+  "list_collections", "get_collection", "create_collection", "add_items_to_collection",
+  "publish_asset", "get_brand", "check_asset_against_brand", "list_layout_templates",
+  "check_layout", "render_layout", "list_newsletter_blocks", "render_newsletter", "submit_for_review",
+]);
+
+function checkTools(file, text) {
+  for (const [, name] of text.matchAll(/`([a-z][a-z0-9]*(?:_[a-z0-9]+)+)`/g)) {
+    if (!stableTools.has(name)) fail(`${file}: unknown tool '${name}'`);
+  }
+}
+
 const market = readJson(".claude-plugin/marketplace.json");
 if (market) {
   for (const k of ["name", "owner", "plugins"]) if (!market[k]) fail(`marketplace.json: missing ${k}`);
@@ -25,12 +38,21 @@ if (market) {
       const f = join(skillsDir, s, "SKILL.md");
       if (!existsSync(f)) { fail(`${s}: SKILL.md missing`); continue; }
       const text = readFileSync(f, "utf8");
+      checkTools(f, text);
+      const refs = join(skillsDir, s, "references");
+      if (existsSync(refs)) {
+        for (const entry of readdirSync(refs)) {
+          if (extname(entry) !== ".md") continue;
+          const ref = join(refs, entry);
+          checkTools(ref, readFileSync(ref, "utf8"));
+        }
+      }
       const fm = text.match(/^---\n([\s\S]*?)\n---\n/);
       if (!fm) { fail(`${f}: frontmatter missing`); continue; }
       const name = fm[1].match(/^name:\s*(.+)$/m)?.[1]?.trim();
       const desc = fm[1].match(/^description:\s*(.+)$/m)?.[1]?.trim();
       if (name !== s) fail(`${f}: name '${name}' must equal folder '${s}'`);
-      if (!desc || desc.length > 1024) fail(`${f}: description missing or longer than 1024 characters`);
+      if (!desc || desc.length >= 1024) fail(`${f}: description required and must be under 1024 characters`);
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(s)) fail(`${f}: skill name must be kebab-case`);
     }
   }

@@ -1,10 +1,11 @@
-# Streaming KI APP for AI agents
+# Streaming KI APP for MCP clients
 
-> Plugin, Agent Skills and connection guides that let Claude Code, Cursor, Codex and other MCP clients work with the Streaming KI APP by MULTIMEDIAFABRIK (Koblach, Austria): a versioned media library for companies with videos, images, PDFs and web pages, semantic search, brand checks and brand-safe drafts.
+> A versioned media library for companies with videos, images, PDFs and web pages, content search, brand checks and drafts.
 
-- MCP endpoint: https://streaming-app.multimediafabrik.com/api/mcp (Streamable HTTP, API key header)
+- Four skills in 1.2.0. Start with [using-streaming-ki-app](plugins/streaming-ki-app/skills/using-streaming-ki-app/SKILL.md). The three previous specialist skills point there for one release.
+- Request the optional tour or [prepare a customer meeting](plugins/streaming-ki-app/skills/using-streaming-ki-app/references/prompts.md).
+- MCP endpoint: https://streaming-app.multimediafabrik.com/api/mcp (Streamable HTTP, OAuth or API key)
 - Tool and limit list: https://streaming-app.multimediafabrik.com/api/mcp/info
-- Claude Code: `claude plugin marketplace add MULTIMEDIAFABRIK/streaming-ki-app-mcp` then `claude plugin install streaming-ki-app@multimediafabrik`
 - Trial: https://apps.multimediafabrik.com/testen?utm_source=github&utm_medium=llms
 - Demo: https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/
 

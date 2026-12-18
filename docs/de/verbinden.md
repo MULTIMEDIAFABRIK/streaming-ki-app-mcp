@@ -30,7 +30,7 @@ codex mcp add streaming-app --url https://streaming-app.multimediafabrik.com/api
 codex mcp login streaming-app
 ```
 
-Dateien aus deiner Shell hochladen (`publish_asset`) braucht weiterhin `STREAMING_APP_API_KEY`, weil der Upload-Befehl außerhalb des KI-Clients läuft. Setz den Schlüssel einmal, wenn dein Agent hochladen soll.
+Für einen vorbereiteten Upload setzt du `STREAMING_APP_API_KEY` lokal. Nur du führst den Befehl aus. Teile den Schlüssel niemals im Chat.
 
 ## API-Schlüssel
 
