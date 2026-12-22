@@ -5,4 +5,4 @@ description: Compatibility entry for Streaming KI APP requests about brand check
 
 # Brand check and layout
 
-For version 1.2.0, follow the [main skill](../using-streaming-ki-app/SKILL.md) and its [safety rules](../using-streaming-ki-app/references/safety.md), then use the [Brand check and layout workflow](../using-streaming-ki-app/references/workflows.md#brand-check-and-layout).
+For version 1.2.1, follow the [main skill](../using-streaming-ki-app/SKILL.md) and its [safety rules](../using-streaming-ki-app/references/safety.md), then use the [Brand check and layout workflow](../using-streaming-ki-app/references/workflows.md#brand-check-and-layout).

@@ -30,7 +30,14 @@ Read the brand, select supported blocks with `list_newsletter_blocks` and connec
 
 ## Subtitles (SRT)
 
-Placeholder only. This workflow is inactive until the SRT fix is live. Do not attempt it or claim subtitles were changed.
+Subtitles are added in the web app by a person. No tool uploads, replaces or deletes them, so never claim that subtitles were changed.
+
+1. [Search](search.md) for the video and confirm the title and the version. Subtitles belong to one version.
+2. If the user has no SRT file yet and gives you a text with times, write the SRT in chat as a draft: numbered blocks, `HH:MM:SS,mmm --> HH:MM:SS,mmm`, start before end, no overlaps. Never invent times or spoken words.
+3. Tell the user the steps: open the video in the library, go to the Subtitles tab, drop the `.srt` file into the field or click it, check the language and select "Untertitel speichern". If that language already exists, the button names the language and says "ersetzen". The language is preset when the file name contains it, for example `video.en.srt`.
+4. The app checks the file at once and names the line of an error. It converts other encodings to UTF-8. If the file has an error, the existing track stays as it is. Help the user correct the named line.
+5. If the language already exists, the new file replaces that track. Say so before the user saves. Deleting a track is a separate step that the app asks to confirm.
+6. Ask the user to play the video and check the subtitles. The player may show the new file a little later.
 
 ## Extras
 

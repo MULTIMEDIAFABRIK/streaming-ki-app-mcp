@@ -8,7 +8,7 @@
     "source": "github"
   },
   "websiteUrl": "https://www.multimediafabrik.com/streaming-ki-app/",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "remotes": [
     {
       "type": "streamable-http",

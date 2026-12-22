@@ -2,7 +2,7 @@
 
 > A versioned media library for companies with videos, images, PDFs and web pages, content search, brand checks and drafts.
 
-- Four skills in 1.2.0. Start with [using-streaming-ki-app](plugins/streaming-ki-app/skills/using-streaming-ki-app/SKILL.md). The three previous specialist skills point there for one release.
+- Four skills in 1.2.1. Start with [using-streaming-ki-app](plugins/streaming-ki-app/skills/using-streaming-ki-app/SKILL.md). The three previous specialist skills point there for one release.
 - Request the optional tour or [prepare a customer meeting](plugins/streaming-ki-app/skills/using-streaming-ki-app/references/prompts.md).
 - MCP endpoint: https://streaming-app.multimediafabrik.com/api/mcp (Streamable HTTP, OAuth or API key)
 - Tool and limit list: https://streaming-app.multimediafabrik.com/api/mcp/info

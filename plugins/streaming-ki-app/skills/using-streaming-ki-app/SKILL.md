@@ -38,7 +38,8 @@ Skip unavailable steps with a brief reason. A test account may already have a de
 | Upload or replace a file | [Upload](references/workflows.md#upload-or-replace) |
 | Check a design or prepare a layout | [Brand check](references/workflows.md#brand-check-and-layout) |
 | Prepare a newsletter | [Newsletter draft](references/workflows.md#newsletter-draft) |
-| Subtitles or other formats | [Inactive SRT workflow and extras](references/workflows.md#subtitles-srt) |
+| Add or replace subtitles (SRT) | [Subtitles in the web app](references/workflows.md#subtitles-srt) |
+| Images, print PDFs or datasheets | [Extras](references/workflows.md#extras) |
 | See examples | [English prompts](references/prompts.md) or [German tour and prompts](references/de.md) |
 
 ## Reply
