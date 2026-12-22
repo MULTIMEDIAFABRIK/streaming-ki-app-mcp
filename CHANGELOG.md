@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1 (2026-12-22)
+
+- Subtitles: the placeholder is now a guide for the Subtitles tab in the web app (SRT check, language, replace). A person saves the file. No tool changes subtitles.
+- Main skill: separate entries for subtitles and for images, print PDFs and datasheets.
+
 ## 1.2.0 (2026-12-18)
 
 - Expanded `using-streaming-ki-app` with an optional tour, a customer meeting workflow and six references including German prompts.

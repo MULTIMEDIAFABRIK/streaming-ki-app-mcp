@@ -112,7 +112,7 @@ Codex signs in with OAuth too. Cursor and scripts use an API key from **MCP keys
 | [`streaming-ki-app-brand-check`](plugins/streaming-ki-app/skills/streaming-ki-app-brand-check/SKILL.md) | Shortcut to brand checks and drafts |
 | [`streaming-ki-app-customer-package`](plugins/streaming-ki-app/skills/streaming-ki-app-customer-package/SKILL.md) | Shortcut to private collections and ZIP packages |
 
-Version 1.2.0 includes four skills. The three shortcuts remain for one release. When installing skills manually, include the main skill with its entire `references` folder.
+Version 1.2.1 includes four skills. The three shortcuts remain for one release. When installing skills manually, include the main skill with its entire `references` folder.
 
 ## Example prompts for a customer meeting
 

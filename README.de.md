@@ -112,7 +112,7 @@ Codex meldet sich ebenfalls per OAuth an. Cursor und Skripte nutzen einen API-Sc
 | [`streaming-ki-app-brand-check`](plugins/streaming-ki-app/skills/streaming-ki-app-brand-check/SKILL.md) | Verweis auf Markenprüfung und Entwürfe |
 | [`streaming-ki-app-customer-package`](plugins/streaming-ki-app/skills/streaming-ki-app-customer-package/SKILL.md) | Verweis auf private Sammlungen und ZIP-Pakete |
 
-Version 1.2.0 enthält vier Skills. Die drei bisherigen Spezialskills verweisen für diese Version auf den Hauptskill. Wenn du die Skills einzeln installierst, kopiere den Hauptskill samt Ordner `references` mit.
+Version 1.2.1 enthält vier Skills. Die drei bisherigen Spezialskills verweisen für diese Version auf den Hauptskill. Wenn du die Skills einzeln installierst, kopiere den Hauptskill samt Ordner `references` mit.
 
 ## Beispiel für deinen Kundentermin
 
