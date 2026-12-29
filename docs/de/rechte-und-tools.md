@@ -12,7 +12,7 @@ Ein Schlüssel kann nie mehr als sein Besitzer. Jeder Schlüssel ist zusätzlich
 | `collections` | Sammlungen, Ordner, ZIP-Pakete | `create_collection`, `add_items_to_collection`, `create_collection_folder`, `create_collection_zip` |
 | `delete` | Papierkorb und Wiederherstellen, mit Bestätigung in zwei Schritten | `request_delete`, `confirm_delete`, `restore_items` |
 | `brand_draft` | Marken-Entwürfe anlegen und vorschlagen | `create_brand`, `propose_brand_draft` |
-| `brand_manage` | Marken-Assets und Bibliotheken verknüpfen | `link_brand_asset`, `assign_brand_library` |
+| `brand_manage` | Markenschriften hochladen, Marken-Assets und Bibliotheken verknüpfen | `upload_brand_font`, `link_brand_asset`, `assign_brand_library` |
 | `newsletter_push` | Nach Freigabe durch einen Menschen eine inaktive Newsletter-Vorlage in Brevo anlegen; verschickt nie Mails | `push_newsletter_to_brevo` |
 
 ## Code-Modus
@@ -23,7 +23,7 @@ Ein Schlüssel kann nie mehr als sein Besitzer. Jeder Schlüssel ist zusätzlich
 
 - Eine Markenversion, ein Layout, einen Newsletter oder ein Datenblatt freigeben. Freigaben machen Menschen in der App.
 - Mails verschicken.
-- Schriftdateien oder Schrift-Links auslesen.
+- Schriftdateien oder Schrift-Links auslesen oder Schriften löschen. Hochladen geht mit `upload_brand_font`, nachdem ein Mensch die Schriftlizenz bestätigt hat.
 - Über die Bibliotheken hinausgehen, auf die ein Schlüssel beschränkt ist.
 
 ## Empfohlene Schlüssel
