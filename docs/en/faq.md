@@ -15,7 +15,7 @@ Every client that supports remote MCP servers over Streamable HTTP. Claude (web,
 Only the libraries and permissions of the key or the sign-in. It never reaches more than its owner can.
 
 **Can the agent delete or publish things on its own?**
-Approvals are human-only in the web app. Deleting needs the `delete` permission and a two-step confirmation. Grant `delete` rarely.
+Approvals are human-only in the web app. Deleting needs the `delete` permission and a two-step confirmation. An OAuth sign-in never includes `delete`, only an API key can. Grant `delete` rarely. The exception is `delete_collection_folder`: it needs only `collections`, has no second step and keeps the collections. See [Permissions and tools](permissions-and-tools.md#deleting-collections-and-folders).
 
 **Where do I report a bug in this guide?**
 Open an issue in this repository. Product questions go to the [request form](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=faq).

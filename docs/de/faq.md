@@ -15,7 +15,7 @@ Jeder Client, der Remote-MCP-Server über Streamable HTTP kann. Claude (Web, Des
 Nur die Bibliotheken und Rechte des Schlüssels oder der Anmeldung. Nie mehr als sein Besitzer.
 
 **Kann der Agent selbst löschen oder freigeben?**
-Freigaben macht nur ein Mensch in der App. Löschen braucht das Recht `delete` und eine Bestätigung in zwei Schritten. Vergib `delete` selten.
+Freigaben macht nur ein Mensch in der App. Löschen braucht das Recht `delete` und eine Bestätigung in zwei Schritten. Die Anmeldung per OAuth enthält `delete` nie, das geht nur mit einem API-Schlüssel. Vergib `delete` selten. Ausnahme ist `delete_collection_folder`: Es braucht nur `collections`, hat keinen zweiten Schritt und behält die Collections. Siehe [Rechte und Tools](rechte-und-tools.md#collections-und-ordner-löschen).
 
 **Wo melde ich einen Fehler in dieser Anleitung?**
 Mach ein Issue in diesem Repo auf. Fragen zum Produkt gehen über das [Anfrage-Formular](https://www.multimediafabrik.com/funnel/streaming-ki-app-anfrage/?utm_source=github&utm_medium=faq-de).
